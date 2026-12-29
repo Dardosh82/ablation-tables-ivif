@@ -135,11 +135,11 @@ def fig1_positive_control():
     axL.set_xticks([1, 3, 10, 30])
     axL.set_xticklabels(["1", "3", "10", "30"])
     axL.set_xlabel("|t|, trained vs untrained  (log scale)")
-    axL.set_title("(a)  LRRNet: SF and AG cannot see an untrained net", fontsize=9.5,
+    axL.set_title("(a)  LRRNet: SF and AG do not separate an untrained net", fontsize=9.5,
                   color=INK, loc="left", pad=9)
     for i, (m, t) in enumerate(zip(order, tvals)):
         if t < T_CRIT:
-            axL.text(t * 1.12, i, "cannot", va="center", fontsize=8, color=FAIL)
+            axL.text(T_CRIT * 1.12, i, "not separated", va="center", fontsize=8, color=FAIL)
     frame(axL, xgrid=True)
 
     # (b) the SAME arm on the second architecture, in the SAME metric order so the rows compare ---

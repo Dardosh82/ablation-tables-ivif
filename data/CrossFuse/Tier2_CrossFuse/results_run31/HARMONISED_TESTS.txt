@@ -1,0 +1,19 @@
+1. Case study I, single-run variants: 3-sigma rule against the common rule (eight-seed s, df 7, Holm across 27)
+  A2 (internal SSL removed) vs R1 config         3-sigma rule  0/27 | t (df 7) uncorrected  0/27 | Holm  0/27
+  A3 (CNN into L) vs R1 config: total effect     3-sigma rule  1/27 | t (df 7) uncorrected  1/27 | Holm  0/27
+  A4 (Transformer into H) vs R1 config           3-sigma rule  3/27 | t (df 7) uncorrected  4/27 | Holm  0/27
+  A5 (widened CNN) vs R1 config: architecture    3-sigma rule  5/27 | t (df 7) uncorrected  5/27 | Holm  0/27
+  A5 - A3: capacity term                         3-sigma rule  4/27 | t (df 7) uncorrected  3/27 | Holm  1/27  [('TNO', 'SD', 6.39)]
+
+2. LRRNet positive control (Run 6), untrained vs trained, five seeds each, from the recorded means and SDs
+  fixed 2.776: 7 of 9 | Welch exact df uncorrected: 7 of 9 | Welch + Holm: 6 of 9
+    Qabf  t  -28.63  df  5.0  p 9.13e-07  Holm 8.22e-06
+    VIF   t  -12.76  df  4.0  p 2.09e-04  Holm 1.67e-03
+    SSIM  t   -7.51  df  4.0  p 1.67e-03  Holm 1.17e-02
+    SCD   t   -6.65  df  4.1  p 2.42e-03  Holm 1.45e-02
+    MI    t   -5.41  df  4.0  p 5.47e-03  Holm 2.73e-02
+    EN    t   -4.65  df  4.1  p 9.37e-03  Holm 3.75e-02
+    SD    t   -3.18  df  4.1  p 3.25e-02  Holm 9.76e-02  ns
+    SF    t   -1.43  df  4.1  p 2.25e-01  Holm 4.01e-01  ns
+    AG    t   -1.52  df  4.1  p 2.01e-01  Holm 4.01e-01  ns
+  half-budget and depth-1 arms (counts only on record): Holm's first threshold over nine metrics at the largest Welch df for 5 vs 5 (8) is |t| > 3.76, above the fixed 2.776 they all failed, so 0 of 9 stands under the common rule; with three seeds the df is lower and the threshold higher still

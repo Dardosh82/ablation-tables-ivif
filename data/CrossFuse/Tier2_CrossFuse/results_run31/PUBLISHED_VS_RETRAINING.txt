@@ -1,0 +1,71 @@
+A. Row I of Table VI (authors' printed values, TNO): two single runs differ with SD s*sqrt(2); s from 8 seeds (df 7); Holm across six
+   s's own 95 % interval: 0.66-2.04 x s
+  metric  Delta        s t at printed       p  Holm p  p over the rounding range  p if s were 0.66x / 2.04x
+  EN       0.01   0.0412         0.17   0.868   1.000        0.74 to 1                   0.8 / 0.94       
+  MI       0.06   0.0535         0.79   0.454   1.000        0.39 to 0.53               0.27 / 0.71       
+  SCD      0.03   0.0614         0.35   0.740   1.000        0.66 to 0.82               0.62 / 0.87       
+  VIF      0.00   0.0062         0.00   1.000   1.000        0.29 to 1                     1 / 1          
+  Qabf     0.01   0.0033         2.17   0.067   0.401      0.0034 to 1                 0.014 / 0.32       
+  SSIM     0.00   0.0076         0.00   1.000   1.000        0.38 to 1                     1 / 1          
+  -> no difference in the row survives Holm at its printed value; the one whose p can fall below 0.05 inside the rounding range or the s-interval is listed above with its bounds
+
+B. The released checkpoint against 8 retrained seeds of the same configuration: 95 % prediction interval mean +/- t(7) s sqrt(1 + 1/8); released value outside it is marked *
+  set       metric  released retrained mean   95 % prediction interval      t       p
+  RoadScene EN        7.4535         7.4547 [     7.3955,      7.5138]  -0.05   0.964
+  RoadScene MI        2.5478         2.3918 [     2.2088,      2.5749]  +2.01   0.084
+  RoadScene SD       52.4027        52.3648 [    50.1041,     54.6256]  +0.04   0.970
+  RoadScene SF       18.0860        18.2979 [    17.7795,     18.8164]  -0.97   0.366
+  RoadScene AG        6.9031         6.9970 [     6.8044,      7.1897]  -1.15   0.287
+  RoadScene VIF       0.7083         0.6859 [     0.6624,      0.7095]  +2.25   0.059
+  RoadScene SCD       1.5767         1.5918 [     1.3703,      1.8133]  -0.16   0.876
+  RoadScene Qabf      0.5933         0.5832 [     0.5720,      0.5944]  +2.12   0.072
+  RoadScene SSIM      0.9646         0.9648 [     0.9486,      0.9811]  -0.04   0.968
+  TNO       EN        7.1933         7.1749 [     7.0717,      7.2781]  +0.42   0.685
+  TNO       MI        2.1618         2.0717 [     1.9374,      2.2059]  +1.59   0.157
+  TNO       SD       48.6891        48.3181 [    47.3049,     49.3312]  +0.87   0.415
+  TNO       SF       14.3436        14.2990 [    13.7568,     14.8413]  +0.19   0.851
+  TNO       AG        5.3552         5.3234 [     5.1036,      5.5433]  +0.34   0.742
+  TNO       VIF       0.7640         0.7493 [     0.7339,      0.7648]  +2.25   0.059
+  TNO       SCD       1.6432         1.6582 [     1.5043,      1.8122]  -0.23   0.824
+  TNO       Qabf      0.5386         0.5367 [     0.5285,      0.5449]  +0.55   0.600
+  TNO       SSIM      0.9807         0.9785 [     0.9595,      0.9975]  +0.28   0.791
+  MSRS      EN        6.6631         6.4948 [     6.0186,      6.9710]  +0.84   0.431
+  MSRS      MI        2.3381         2.2167 [     1.9970,      2.4365]  +1.31   0.233
+  MSRS      SD       43.7752        43.0192 [    39.1344,     46.9040]  +0.46   0.659
+  MSRS      SF       12.6118        12.9350 [    12.1144,     13.7557]  -0.93   0.383
+  MSRS      AG        3.9777         3.9941 [     3.6265,      4.3617]  -0.10   0.919
+  MSRS      VIF       0.9094         0.8331 [     0.7168,      0.9495]  +1.55   0.165
+  MSRS      SCD       1.6668         1.5543 [     1.1869,      1.9217]  +0.72   0.493
+  MSRS      Qabf      0.6201         0.6018 [     0.5658,      0.6378]  +1.20   0.268
+  MSRS      SSIM      0.9630         0.9153 [     0.8363,      0.9943]  +1.43   0.197
+
+C. The released checkpoint against the released code's own configuration (R1, R1b; mean of 2), spread from the 8 seeds (df 7): t = (released - mean) / (s sqrt(1 + 1/2)); Holm across all 27 cells
+  set       metric  released   R1 mean      t       p  Holm p
+  RoadScene EN        7.4535    7.4546  -0.04   0.971   1.000
+  RoadScene MI        2.5478    2.3910  +1.75   0.123   1.000
+  RoadScene SD       52.4027   52.4265  -0.02   0.983   1.000
+  RoadScene SF       18.0860   18.4380  -1.39   0.207   1.000
+  RoadScene AG        6.9031    7.0416  -1.47   0.184   1.000
+  RoadScene VIF       0.7083    0.6857  +1.97   0.090   1.000
+  RoadScene SCD       1.5767    1.6042  -0.25   0.807   1.000
+  RoadScene Qabf      0.5933    0.5842  +1.66   0.141   1.000
+  RoadScene SSIM      0.9646    0.9648  -0.03   0.976   1.000
+  TNO       EN        7.1933    7.1759  +0.35   0.739   1.000
+  TNO       MI        2.1618    2.0707  +1.39   0.208   1.000
+  TNO       SD       48.6891   48.0889  +1.21   0.264   1.000
+  TNO       SF       14.3436   14.5916  -0.94   0.380   1.000
+  TNO       AG        5.3552    5.4239  -0.64   0.543   1.000
+  TNO       VIF       0.7640    0.7423  +2.87   0.024   0.646   p < 0.05 uncorrected
+  TNO       SCD       1.6432    1.6816  -0.51   0.625   1.000
+  TNO       Qabf      0.5386    0.5364  +0.54   0.605   1.000
+  TNO       SSIM      0.9807    0.9807  +0.00   0.999   1.000
+  MSRS      EN        6.6631    6.4981  +0.71   0.501   1.000
+  MSRS      MI        2.3381    2.3010  +0.35   0.740   1.000
+  MSRS      SD       43.7752   43.1696  +0.32   0.759   1.000
+  MSRS      SF       12.6118   13.0329  -1.05   0.328   1.000
+  MSRS      AG        3.9777    3.9790  -0.01   0.995   1.000
+  MSRS      VIF       0.9094    0.8350  +1.31   0.232   1.000
+  MSRS      SCD       1.6668    1.4653  +1.12   0.298   1.000
+  MSRS      Qabf      0.6201    0.6044  +0.89   0.402   1.000
+  MSRS      SSIM      0.9630    0.9039  +1.53   0.170   1.000
+  -> uncorrected p < 0.05 in 1 of 27 cells; after Holm in 0

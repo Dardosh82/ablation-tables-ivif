@@ -27,6 +27,8 @@ SCRIPT_DIRS = {   # script (shipped in scripts/runs29-32/) -> the folder under s
     "analyse_run30.py": "CrossFuse/Tier3_CrossFuse/scripts",
     "build_run31_kernels.py": "CrossFuse/Tier2_CrossFuse/scripts", "analyse_run31.py": "CrossFuse/Tier2_CrossFuse/scripts",
     "recompute_with_sigma8.py": "CrossFuse/Tier2_CrossFuse/scripts",
+    "published_vs_retraining.py": "CrossFuse/Tier2_CrossFuse/scripts", "harmonised_tests.py": "CrossFuse/Tier2_CrossFuse/scripts",
+    "margin_sensitivity.py": "LRRNet/scripts",
     # case study I's sigma-scaled analyses, which recompute_with_sigma8.py re-runs with only the sigma block swapped
     "audit_sigma_estimator.py": "CrossFuse/Tier3_CrossFuse/scripts", "analyse_tier3.py": "CrossFuse/Tier3_CrossFuse/scripts",
     "analyse_a4.py": "CrossFuse/Tier3_CrossFuse/scripts", "analyse_a3_a5.py": "CrossFuse/Tier3_CrossFuse/scripts",
@@ -39,6 +41,11 @@ RUNS = [   # (script, recorded output in data/, output written in _tree)
     ("LRRNet/scripts/analyse_run32.py", "LRRNet/results_run32/RUN32_ANALYSIS.txt"),
     ("CrossFuse/Tier2_CrossFuse/scripts/recompute_with_sigma8.py",
      "CrossFuse/Tier2_CrossFuse/results_run31/SIGMA8_RECOMPUTE.txt"),
+    # the supervisor's statistical review (2026-12-29)
+    ("LRRNet/scripts/margin_sensitivity.py", "LRRNet/results_margins/MARGIN_SENSITIVITY.txt"),
+    ("CrossFuse/Tier2_CrossFuse/scripts/published_vs_retraining.py",
+     "CrossFuse/Tier2_CrossFuse/results_run31/PUBLISHED_VS_RETRAINING.txt"),
+    ("CrossFuse/Tier2_CrossFuse/scripts/harmonised_tests.py", "CrossFuse/Tier2_CrossFuse/results_run31/HARMONISED_TESTS.txt"),
 ]
 
 

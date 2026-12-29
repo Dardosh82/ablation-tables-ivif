@@ -72,7 +72,7 @@ evaluator wrote them), by the folder they were written to. Run numbers are those
 | `data/CrossFuse/Tier2_CrossFuse/results_run31/cf-run31-c` | 1 |
 | `data/CrossFuse/Tier2_CrossFuse/results_run31/cf-run31-c/models_R3s49` | 1 |
 | `data/CrossFuse/Tier2_CrossFuse/results_run31/cf-run31-c/tables_R3s49_raw` | 6 |
-| `data/CrossFuse/Tier2_CrossFuse/results_run31` | 2 |
+| `data/CrossFuse/Tier2_CrossFuse/results_run31` | 4 |
 | `data/CrossFuse/Tier2_CrossFuse/upload_code` | 1 |
 | `data/CrossFuse/Tier2_CrossFuse/upload_models` | 1 |
 | `data/CrossFuse/Tier2_CrossFuse/upload_r2model` | 2 |
@@ -309,6 +309,7 @@ evaluator wrote them), by the folder they were written to. Run numbers are those
 | `data/LRRNet/results_lrrnet-run23-a4` | 1 |
 | `data/LRRNet/results_lrrnet-run23b-b1` | 1 |
 | `data/LRRNet/results_m3_k1000` | 1 |
+| `data/LRRNet/results_margins` | 2 |
 | `data/LRRNet/results_run10_nb2` | 1 |
 | `data/LRRNet/results_run10_nb4a` | 1 |
 | `data/LRRNet/results_run10_nb4b` | 1 |
